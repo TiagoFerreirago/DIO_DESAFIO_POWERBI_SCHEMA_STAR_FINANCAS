@@ -6,7 +6,7 @@ O desafio foi utilizar a tabela base de finanças do Power BI para criar tabelas
 
 ## Diagrama do modelo
 
-![Diagrama do modelo estrela](diagrama_modelo.png)
+![Diagrama do modelo estrela](https://github.com/TiagoFerreirago/DIO_DESAFIO_POWERBI_SCHEMA_STAR_FINANCAS/blob/main/FINANCAS_SCHEMA_STAR.png)
 
 ## Tabelas
 
